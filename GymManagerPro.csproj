@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>GymManagerPro</AssemblyName>
+    <RootNamespace>GymManagerPro</RootNamespace>
+    <!-- Permite usar Microsoft.VisualBasic.Interaction.InputBox -->
+    <MyType>WindowsForms</MyType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Gráficas de ingresos en el Dashboard -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.29" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.29">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="ScottPlot.WinForms" Version="5.0.55" />
+    <!-- Generación de reportes PDF -->
+    <PackageReference Include="itext7" Version="8.0.5" />
+    <!-- Conexión a SQL Server (ADO.NET moderno) -->
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.2" />
+  </ItemGroup>
+
+  <!-- Habilita Microsoft.VisualBasic para InputBox -->
+  <ItemGroup>
+    <Using Include="Microsoft.VisualBasic" />
+  </ItemGroup>
+
+</Project>
